@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EventPro | Home</title>
+
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="logo">EventPro</div>
+
+    <div class="nav-links">
+      <a href="./index.html">Home</a>
+      <a href="./about.html">About Us</a>
+      <a href="./contact.html">Contact Us</a>
+      <a href="./calendar.html">Calendar</a>
+      <a href="./dashboard.html">Dashboard</a>
+      <a href="#" onclick="logout()">Logout</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+
+      <h2 class="welcomeUser"></h2>
+
+      <h1>Professional Event Tracker</h1>
+
+      <p>
+        Track local events, manage schedules, update event information,
+        and view everything through a clean dashboard and calendar.
+      </p>
+
+      <a href="./dashboard.html" class="btn">
+        Manage Events
+      </a>
+
+    </div>
+  </section>
+
+  <section class="section">
+
+    <h2 class="section-title">All Events</h2>
+
+    <div class="events-grid" id="eventsContainer"></div>
+
+  </section>
+
+  <script src="./js/protect.js"></script>
+  <script src="./js/config.js"></script>
+  <script src="./js/home.js"></script>
+
+</body>
+</html>

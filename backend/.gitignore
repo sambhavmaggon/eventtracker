@@ -1,0 +1,19 @@
+.env
+node_modules/*
+
+# Node.js
+backend/node_modules/
+frontend/node_modules/
+
+# Python
+analytics/venv/
+analytics/__pycache__/
+*.pyc
+
+# Environment files
+.env
+backend/.env
+analytics/.env
+
+# Logs
+*.log

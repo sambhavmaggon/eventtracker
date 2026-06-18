@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register | EventPro</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">EventPro</div>
+  <div class="nav-links">
+    <a href="./login.html">Login</a>
+    <a href="./register.html">Register</a>
+  </div>
+</nav>
+
+<div class="auth-page">
+  <div class="auth-box">
+    <h2>Create Account</h2>
+
+    <form id="registerForm">
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" id="registerName" required>
+      </div>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" id="registerEmail" required>
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="registerPassword" required>
+      </div>
+
+      <div class="form-group">
+        <label>Date of Birth</label>
+        <input type="date" id="registerDob" required>
+      </div>
+
+      <div class="form-group">
+        <label>Age</label>
+        <input type="text" id="registerAge" readonly placeholder="Age will appear automatically">
+      </div>
+
+      <div class="form-group">
+        <label>Contact Number</label>
+        <input type="tel" id="registerContact" required>
+      </div>
+
+      <div class="form-group">
+        <label>Gender</label>
+        <select id="registerGender" required>
+          <option value="">Select Gender</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Role</label>
+        <select id="registerRole">
+          <option value="user">User</option>
+          <option value="admin">Admin</option>
+        </select>
+      </div>
+
+      <button class="btn" type="submit">Register</button>
+    </form>
+
+    <p class="auth-link">Already have account? <a href="./login.html">Login</a></p>
+  </div>
+</div>
+
+<script src="./js/config.js"></script>
+<script src="./js/auth.js"></script>
+
+</body>
+</html>

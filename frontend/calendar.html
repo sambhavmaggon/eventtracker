@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calendar | EventPro</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<div class="dashboard-layout">
+
+  <aside class="sidebar">
+    <h2>EventPro</h2>
+    <a href="./index.html">Home</a>
+    <a href="./about.html">About Us</a>
+    <a href="./contact.html">Contact Us</a>
+    <a href="./dashboard.html">Dashboard</a>
+    <a href="./calendar.html" class="active">Calendar</a>
+    <a href="#" onclick="logout()">Logout</a>
+  </aside>
+
+  <main class="main-content">
+
+    <div class="calendar-box">
+
+      <div class="calendar-header">
+        <h2 id="monthTitle">Calendar</h2>
+
+        <div class="calendar-nav">
+          <button id="prevMonth">← Previous</button>
+          <button id="nextMonth">Next →</button>
+        </div>
+      </div>
+
+      <div class="calendar-grid" id="calendarGrid"></div>
+
+    </div>
+
+  </main>
+
+</div>
+
+<script src="./js/protect.js"></script>
+<script src="./js/config.js"></script>
+<script src="./js/calendar.js"></script>
+
+</body>
+</html>
